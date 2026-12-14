@@ -1,0 +1,19 @@
+Gen 1, Best fitness: 137.1663, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu')]
+Gen 2, Best fitness: 67.2265, Arch: [(128, 'elu'), (32, 'elu'), (32, 'elu'), (128, 'relu')]
+Gen 3, Best fitness: 48.8454, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 4, Best fitness: 44.1109, Arch: [(128, 'elu'), (128, 'relu'), (128, 'relu'), (128, 'relu')]
+Gen 5, Best fitness: 45.5632, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'elu')]
+Gen 6, Best fitness: 41.0352, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 7, Best fitness: 46.6990, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 8, Best fitness: 46.2359, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 9, Best fitness: 41.8122, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 10, Best fitness: 48.8533, Arch: [(128, 'elu'), (32, 'tanh'), (128, 'relu'), (128, 'relu')]
+Gen 11, Best fitness: 41.1542, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 12, Best fitness: 50.6640, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 13, Best fitness: 46.0328, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Gen 14, Best fitness: 46.1101, Arch: [(128, 'elu'), (32, 'elu'), (128, 'elu'), (128, 'relu')]
+Gen 15, Best fitness: 41.5214, Arch: [(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+
+Final Best Arch
+[(128, 'elu'), (32, 'elu'), (128, 'relu'), (128, 'relu')]
+Fitness: 41.52141571044922
