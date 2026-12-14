@@ -26,9 +26,7 @@ subject to the following constraints:
 
 **Composition bounds:**
 
-\[
-1 \leq A \leq 5
-\]
+\[ 1 \leq A \leq 5 \]
 
 \[
 0.5 \leq B \leq 4
